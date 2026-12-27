@@ -1,0 +1,86 @@
+/*
+ * Cetar Design Tokens — derived 1:1 from docs/design.md
+ * OpenCode terminal-native system: warm cream canvas, near-black ink,
+ * 100% monospace typography, 1px hairline borders, 4px interactive radius,
+ * zero drop shadows, zero gradients.
+ */
+
+:root {
+  /* Brand & Ink */
+  --color-primary: #201d1d;
+  --color-on-primary: #fdfcfc;
+  --color-ink: #201d1d;
+  --color-ink-deep: #0f0000;
+  --color-charcoal: #302c2c;
+  --color-body: #424245;
+  --color-mute: #646262;
+  --color-stone: #6e6e73;
+  --color-ash: #9a9898;
+
+  /* Surfaces */
+  --color-canvas: #fdfcfc;
+  --color-surface-soft: #f8f7f7;
+  --color-surface-card: #f1eeee;
+  --color-surface-dark: #201d1d;
+  --color-surface-dark-elevated: #302c2c;
+
+  /* Borders */
+  --color-hairline: rgba(15, 0, 0, 0.12);
+  --color-hairline-strong: #646262;
+
+  /* On Dark */
+  --color-on-dark: #fdfcfc;
+  --color-on-dark-mute: #9a9898;
+
+  /* Semantic HIG Ramp (TUI & operational states) */
+  --color-accent: #007aff;
+  --color-accent-hover: #0056b3;
+  --color-accent-active: #004085;
+  --color-warning: #ff9f0a;
+  --color-warning-hover: #cc7f08;
+  --color-warning-active: #995f06;
+  --color-danger: #ff3b30;
+  --color-danger-hover: #d70015;
+  --color-danger-active: #a50011;
+  --color-success: #30d158;
+
+  /* Typography (100% Monospace) */
+  --font-mono:
+    "Berkeley Mono", "JetBrains Mono", "IBM Plex Mono", "Cascadia Mono", ui-monospace,
+    SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --text-display-size: 38px;
+  --text-heading-size: 16px;
+  --text-body-size: 16px;
+  --text-button-size: 16px;
+  --text-caption-size: 14px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+
+  --leading-tight: 1;
+  --leading-normal: 1.5;
+  --leading-relaxed: 2;
+
+  /* Border Radius (strictly 0px / 4px / 9999px) */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-full: 9999px;
+
+  /* Spacing Scale */
+  --space-xxs: 1px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-section: 96px;
+
+  /* Component Heights */
+  --height-nav: 56px;
+  --height-btn: 36px;
+  --height-input: 40px;
+  --height-dock: 68px;
+}
