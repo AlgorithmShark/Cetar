@@ -21,7 +21,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
 uuid = { version = "1", features = ["v4"] }
-cpal = "0.15"
+cpal = "0.18"
 symphonia = { version = "0.5", features = ["mp3", "pcm", "wav", "ogg", "vorbis", "flac", "isomp4", "aac", "alac"] }
 crossbeam-channel = "0.5"
 ringbuf = "0.4"
